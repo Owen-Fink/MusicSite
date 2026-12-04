@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <rect width="300" height="300" fill="#3d4a2e"/>
+  <g fill="none" stroke="#9ec3c9" stroke-linecap="round">
+    <path d="M150 0 C150 60 140 100 150 140" stroke-width="14"/>
+    <path d="M150 140 C120 180 80 220 40 300" stroke-width="9"/>
+    <path d="M150 140 C150 200 140 250 150 300" stroke-width="9"/>
+    <path d="M150 140 C185 185 230 230 270 300" stroke-width="9"/>
+    <path d="M95 210 C80 240 90 270 85 300" stroke-width="5"/>
+    <path d="M205 205 C225 240 210 270 215 300" stroke-width="5"/>
+  </g>
+  <path d="M120 40 L150 15 L180 40Z" fill="none" stroke="#e8d9b5" stroke-width="3"/>
+  <text x="150" y="80" text-anchor="middle" font-family="Georgia, serif" font-size="26" letter-spacing="6" fill="#e8d9b5">DELTA</text>
+</svg>

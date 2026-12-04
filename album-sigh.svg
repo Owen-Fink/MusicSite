@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <rect width="300" height="300" fill="#f2d9a6"/>
+  <circle cx="150" cy="190" r="70" fill="#e8964a"/>
+  <path d="M0 200 Q75 160 150 195 T300 185 V300 H0Z" fill="#6b7a4a"/>
+  <path d="M0 240 Q90 205 180 235 T300 230 V300 H0Z" fill="#4c5a33"/>
+  <text x="150" y="60" text-anchor="middle" font-family="Georgia, serif" font-size="26" fill="#3b2615">Sigh No More</text>
+</svg>

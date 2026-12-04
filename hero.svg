@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1f2a44"/>
+      <stop offset="0.55" stop-color="#8a4b3a"/>
+      <stop offset="1" stop-color="#e0a050"/>
+    </linearGradient>
+    <linearGradient id="stage" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6b4426"/>
+      <stop offset="1" stop-color="#3b2615"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffe7a8" stop-opacity="1"/>
+      <stop offset="1" stop-color="#ffe7a8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="400" fill="url(#sky)"/>
+  <!-- distant hills -->
+  <path d="M0 270 Q120 220 260 255 T520 245 T780 240 T960 250 V400 H0Z" fill="#2c2a30" opacity="0.7"/>
+  <!-- string lights -->
+  <path d="M0 40 Q240 110 480 60 Q720 10 960 70" fill="none" stroke="#2b2118" stroke-width="2"/>
+  <g>
+    <circle cx="60" cy="60" r="16" fill="url(#glow)"/><circle cx="60" cy="60" r="4" fill="#ffe7a8"/>
+    <circle cx="150" cy="80" r="16" fill="url(#glow)"/><circle cx="150" cy="80" r="4" fill="#ffe7a8"/>
+    <circle cx="240" cy="86" r="16" fill="url(#glow)"/><circle cx="240" cy="86" r="4" fill="#ffe7a8"/>
+    <circle cx="330" cy="80" r="16" fill="url(#glow)"/><circle cx="330" cy="80" r="4" fill="#ffe7a8"/>
+    <circle cx="420" cy="66" r="16" fill="url(#glow)"/><circle cx="420" cy="66" r="4" fill="#ffe7a8"/>
+    <circle cx="540" cy="48" r="16" fill="url(#glow)"/><circle cx="540" cy="48" r="4" fill="#ffe7a8"/>
+    <circle cx="640" cy="38" r="16" fill="url(#glow)"/><circle cx="640" cy="38" r="4" fill="#ffe7a8"/>
+    <circle cx="740" cy="40" r="16" fill="url(#glow)"/><circle cx="740" cy="40" r="4" fill="#ffe7a8"/>
+    <circle cx="840" cy="52" r="16" fill="url(#glow)"/><circle cx="840" cy="52" r="4" fill="#ffe7a8"/>
+    <circle cx="930" cy="66" r="16" fill="url(#glow)"/><circle cx="930" cy="66" r="4" fill="#ffe7a8"/>
+  </g>
+  <!-- stage floor -->
+  <rect x="0" y="320" width="960" height="80" fill="url(#stage)"/>
+  <g stroke="#2b1a0e" stroke-width="2" opacity="0.6">
+    <line x1="0" y1="345" x2="960" y2="345"/><line x1="0" y1="372" x2="960" y2="372"/>
+  </g>
+  <!-- kick drum -->
+  <g transform="translate(450 250)">
+    <ellipse cx="0" cy="40" rx="62" ry="62" fill="#5a3a22" stroke="#b8862b" stroke-width="6"/>
+    <ellipse cx="0" cy="40" rx="50" ry="50" fill="#f4ecd8"/>
+    <text x="0" y="48" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#3b2615">M&amp;S</text>
+  </g>
+  <!-- acoustic guitar leaning -->
+  <g transform="translate(250 175) rotate(-12)">
+    <rect x="-7" y="-90" width="14" height="110" fill="#3b2615"/>
+    <rect x="-11" y="-112" width="22" height="26" rx="4" fill="#2b1a0e"/>
+    <ellipse cx="0" cy="60" rx="46" ry="42" fill="#c98a3e" stroke="#3b2615" stroke-width="4"/>
+    <ellipse cx="0" cy="115" rx="58" ry="52" fill="#c98a3e" stroke="#3b2615" stroke-width="4"/>
+    <circle cx="0" cy="78" r="14" fill="#2b1a0e"/>
+    <rect x="-18" y="130" width="36" height="7" fill="#2b1a0e"/>
+    <g stroke="#f4ecd8" stroke-width="1"><line x1="-4" y1="-105" x2="-4" y2="133"/><line x1="0" y1="-105" x2="0" y2="133"/><line x1="4" y1="-105" x2="4" y2="133"/></g>
+  </g>
+  <!-- banjo on stand -->
+  <g transform="translate(680 185) rotate(10)">
+    <rect x="-6" y="-110" width="12" height="130" fill="#3b2615"/>
+    <path d="M-10 -132 h20 l4 24 h-28z" fill="#2b1a0e"/>
+    <circle cx="0" cy="80" r="62" fill="#b8862b"/>
+    <circle cx="0" cy="80" r="54" fill="#f4ecd8"/>
+    <circle cx="0" cy="80" r="54" fill="none" stroke="#d8c9a8" stroke-width="2"/>
+    <rect x="-16" y="100" width="32" height="6" fill="#3b2615"/>
+    <g stroke="#2b2118" stroke-width="1"><line x1="-4" y1="-125" x2="-4" y2="125"/><line x1="0" y1="-125" x2="0" y2="125"/><line x1="4" y1="-125" x2="4" y2="125"/></g>
+  </g>
+  <!-- microphone -->
+  <g stroke="#1a1a1a" stroke-width="4" fill="none">
+    <line x1="560" y1="320" x2="560" y2="200"/>
+    <line x1="535" y1="320" x2="585" y2="320"/>
+  </g>
+  <rect x="552" y="182" width="16" height="26" rx="8" fill="#555"/>
+</svg>

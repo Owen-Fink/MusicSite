@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 260" width="400" height="260">
+  <rect width="400" height="260" fill="#efe3c6"/>
+  <g transform="translate(200 130) rotate(-60)">
+    <!-- neck -->
+    <rect x="-10" y="-200" width="20" height="160" fill="#5a3a22"/>
+    <g fill="#d8c9a8">
+      <rect x="-10" y="-180" width="20" height="2"/><rect x="-10" y="-155" width="20" height="2"/>
+      <rect x="-10" y="-132" width="20" height="2"/><rect x="-10" y="-110" width="20" height="2"/>
+      <rect x="-10" y="-90" width="20" height="2"/><rect x="-10" y="-72" width="20" height="2"/>
+    </g>
+    <!-- headstock -->
+    <path d="M-14 -232 h28 l6 34 h-40z" fill="#3b2615"/>
+    <g fill="#b8862b"><circle cx="-18" cy="-222" r="4"/><circle cx="-20" cy="-206" r="4"/><circle cx="18" cy="-222" r="4"/><circle cx="20" cy="-206" r="4"/></g>
+    <!-- fifth string peg -->
+    <circle cx="14" cy="-120" r="4" fill="#b8862b"/>
+    <!-- pot -->
+    <circle cx="0" cy="30" r="78" fill="#b8862b"/>
+    <g fill="#8a6420">
+      <circle cx="0" cy="-44" r="4"/><circle cx="52" cy="-22" r="4"/><circle cx="74" cy="30" r="4"/><circle cx="52" cy="82" r="4"/>
+      <circle cx="0" cy="104" r="4"/><circle cx="-52" cy="82" r="4"/><circle cx="-74" cy="30" r="4"/><circle cx="-52" cy="-22" r="4"/>
+    </g>
+    <circle cx="0" cy="30" r="66" fill="#fbf6ea"/>
+    <!-- bridge & tailpiece -->
+    <rect x="-18" y="52" width="36" height="6" fill="#3b2615"/>
+    <path d="M-10 92 h20 l-4 18 h-12z" fill="#5a3a22"/>
+    <!-- strings -->
+    <g stroke="#2b2118" stroke-width="1">
+      <line x1="-6" y1="-200" x2="-6" y2="95"/><line x1="-3" y1="-200" x2="-3" y2="95"/>
+      <line x1="0" y1="-200" x2="0" y2="95"/><line x1="3" y1="-200" x2="3" y2="95"/>
+      <line x1="7" y1="-120" x2="6" y2="95"/>
+    </g>
+  </g>
+</svg>
